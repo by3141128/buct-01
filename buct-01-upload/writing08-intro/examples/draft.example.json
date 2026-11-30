@@ -1,0 +1,46 @@
+{
+  "case_id": "EXAMPLE-INTRO-001",
+  "language": "zh",
+  "target": {"venue": "示例期刊（未知格式）", "audience": "同领域方法研究者", "length": "约 700 字"},
+  "sections": {
+    "background": "",
+    "related_work": "",
+    "research_gap": "",
+    "contributions": ""
+  },
+  "references": [
+    {"id": "R1", "authors": "Li, X.; Wang, Y.", "year": "2021", "title": "静态先验方法的合成示例", "source": "示例期刊 A（合成示例）", "doi": "", "locator": "材料/refs.csv#R1；材料/paper-a.pdf p.2", "group": "路线A：静态先验", "status": "verified"},
+    {"id": "R2", "authors": "Chen, H.", "year": "2022", "title": "稳态评测方法的合成示例", "source": "示例会议 B（合成示例）", "doi": "", "locator": "材料/refs.csv#R2；材料/paper-b.pdf §3", "group": "路线A：静态先验", "status": "verified"},
+    {"id": "R3", "authors": "Kumar, R.; Sato, M.; Ivanov, D.", "year": "2023", "title": "在线自适应方法的合成示例", "source": "示例期刊 C（合成示例）", "doi": "", "locator": "材料/refs.csv#R3；材料/paper-c.pdf 表1", "group": "路线B：在线自适应", "status": "verified"},
+    {"id": "R4", "authors": "Zhang, Q.", "year": "2019", "title": "离线评价指标的合成示例", "source": "示例期刊 D（合成示例）", "doi": "", "locator": "材料/refs.csv#R4；材料/paper-d.pdf §4", "group": "路线B：在线自适应", "status": "verified"}
+  ],
+  "claims": [
+    {"id": "C1", "section": "background", "text": "在示例任务中，输入分布随部署环境变化，依赖固定先验的方法在漂移出现后误差持续上升。",
+     "citation_ids": ["R1"], "source_locator": "R1: 材料/paper-a.pdf p.2 图1", "status": "supported"},
+    {"id": "C2", "section": "background", "text": "已有评测多以离线指标报告效果，很少记录部署期的累计代价，因此离线更准并不等于部署期更省。",
+     "citation_ids": ["R4"], "source_locator": "R4: 材料/paper-d.pdf §4 指标定义", "status": "supported"},
+    {"id": "C3", "section": "related_work", "group": "路线A：静态先验",
+     "text": "路线A用离线数据拟合一次先验，在稳态条件下误差最低；其适用条件是训练与部署分布一致，两篇工作均未给出漂移检测机制。",
+     "citation_ids": ["R1", "R2"], "source_locator": "R1: 材料/paper-a.pdf §3；R2: 材料/paper-b.pdf §3", "status": "supported"},
+    {"id": "C4", "section": "related_work", "group": "路线B：在线自适应",
+     "text": "路线B以在线更新替代固定先验，代价是每一步都需要额外标注，因而标注预算成为其主要约束。",
+     "citation_ids": ["R3"], "source_locator": "R3: 材料/paper-c.pdf §2", "status": "supported"},
+    {"id": "C5", "section": "related_work", "group": "路线B：在线自适应",
+     "text": "路线B的公开结果只在充足标注预算下报告，低预算区间的表现尚无论文覆盖。",
+     "citation_ids": ["R3", "R4"], "source_locator": "R3: 材料/paper-c.pdf 表1；R4: 材料/paper-d.pdf §4", "status": "supported"}
+  ],
+  "gaps": [
+    {"text": "已有工作未在低标注预算与分布漂移同时出现的设定下评估，因而无法判断在线更新是否仍优于固定先验。",
+     "derived_from": ["R2", "R3"],
+     "rationale": "共同限制：路线A只在稳态评估（R2），路线B只在充足标注下评估（R3），两者的适用条件不重叠。"},
+    {"text": "现有评测只报告离线指标，缺少部署期累计代价的比较，导致更准与更省无法区分。",
+     "derived_from": ["R4"],
+     "rationale": "未覆盖场景：R4的指标集合不含在线代价。"}
+  ],
+  "contributions": [
+    {"text": "给出一个在低标注预算下检测分布漂移并触发更新的流程。", "evidence_locator": "材料/method.md §2.1（流程）"},
+    {"text": "在评测中补入部署期累计代价，与离线指标并列报告。", "evidence_locator": "材料/exp.md 表2（指标定义）"},
+    {"text": "在示例设定的两个漂移强度下比较两条路线的取舍。", "evidence_locator": "材料/exp.md 图3（对照实验）"}
+  ],
+  "note": "全部文献、数字与定位均为合成接口示例，不是任何正式案例的答案。"
+}

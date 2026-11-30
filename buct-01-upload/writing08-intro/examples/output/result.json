@@ -1,0 +1,180 @@
+{
+  "case_id": "EXAMPLE-INTRO-001",
+  "status": "ok",
+  "skill": "evidence-linked-introduction",
+  "renderer": "scripts/render_intro.py",
+  "language": "zh",
+  "citation_style": "bracket",
+  "outputs": {
+    "manuscript.md": "/app/output/manuscript.md",
+    "evidence_map.md": "/app/output/evidence_map.md",
+    "draft.json": "/app/output/draft.json",
+    "result.json": "/app/output/result.json",
+    "audit.json": "/app/output/audit.json"
+  },
+  "counts": {
+    "references": 4,
+    "claims": 5,
+    "gaps": 2,
+    "contributions": 3
+  },
+  "sources": [
+    {
+      "id": "R1",
+      "authors": "Li, X.; Wang, Y.",
+      "year": "2021",
+      "title": "静态先验方法的合成示例",
+      "source": "示例期刊 A（合成示例）",
+      "doi": "",
+      "locator": "材料/refs.csv#R1；材料/paper-a.pdf p.2",
+      "group": "路线A：静态先验",
+      "status": "verified"
+    },
+    {
+      "id": "R2",
+      "authors": "Chen, H.",
+      "year": "2022",
+      "title": "稳态评测方法的合成示例",
+      "source": "示例会议 B（合成示例）",
+      "doi": "",
+      "locator": "材料/refs.csv#R2；材料/paper-b.pdf §3",
+      "group": "路线A：静态先验",
+      "status": "verified"
+    },
+    {
+      "id": "R3",
+      "authors": "Kumar, R.; Sato, M.; Ivanov, D.",
+      "year": "2023",
+      "title": "在线自适应方法的合成示例",
+      "source": "示例期刊 C（合成示例）",
+      "doi": "",
+      "locator": "材料/refs.csv#R3；材料/paper-c.pdf 表1",
+      "group": "路线B：在线自适应",
+      "status": "verified"
+    },
+    {
+      "id": "R4",
+      "authors": "Zhang, Q.",
+      "year": "2019",
+      "title": "离线评价指标的合成示例",
+      "source": "示例期刊 D（合成示例）",
+      "doi": "",
+      "locator": "材料/refs.csv#R4；材料/paper-d.pdf §4",
+      "group": "路线B：在线自适应",
+      "status": "verified"
+    }
+  ],
+  "uncertainty": [],
+  "warnings": [],
+  "change_records": [
+    {
+      "seq": 1,
+      "action": "render",
+      "target": "manuscript.md",
+      "tool": "render_intro.py",
+      "detail": "四部分；5 论断/2 空白/3 贡献/4 引用"
+    },
+    {
+      "seq": 2,
+      "action": "render",
+      "target": "evidence_map.md",
+      "tool": "render_intro.py",
+      "detail": "claim→citation/source、gap→derivation、contribution→evidence"
+    },
+    {
+      "seq": 3,
+      "action": "status",
+      "target": "result.json",
+      "detail": "status=ok；audit_intro.py 尚需运行；未决项见 uncertainty"
+    },
+    {
+      "seq": 4,
+      "action": "audit",
+      "target": "audit.json",
+      "tool": "audit_intro.py",
+      "detail": "audit=passed；failed=0；result.status=ok"
+    }
+  ],
+  "limitations": "机械渲染与审计不证明转述准确、分组合理或空白成立；这些仍需对照原材料复核。",
+  "output_contract": {
+    "manuscript": "/app/output/manuscript.md",
+    "evidence_map": "/app/output/evidence_map.md",
+    "status": "ok",
+    "sources": [
+      {
+        "id": "R1",
+        "authors": "Li, X.; Wang, Y.",
+        "year": "2021",
+        "title": "静态先验方法的合成示例",
+        "source": "示例期刊 A（合成示例）",
+        "doi": "",
+        "locator": "材料/refs.csv#R1；材料/paper-a.pdf p.2",
+        "group": "路线A：静态先验",
+        "status": "verified"
+      },
+      {
+        "id": "R2",
+        "authors": "Chen, H.",
+        "year": "2022",
+        "title": "稳态评测方法的合成示例",
+        "source": "示例会议 B（合成示例）",
+        "doi": "",
+        "locator": "材料/refs.csv#R2；材料/paper-b.pdf §3",
+        "group": "路线A：静态先验",
+        "status": "verified"
+      },
+      {
+        "id": "R3",
+        "authors": "Kumar, R.; Sato, M.; Ivanov, D.",
+        "year": "2023",
+        "title": "在线自适应方法的合成示例",
+        "source": "示例期刊 C（合成示例）",
+        "doi": "",
+        "locator": "材料/refs.csv#R3；材料/paper-c.pdf 表1",
+        "group": "路线B：在线自适应",
+        "status": "verified"
+      },
+      {
+        "id": "R4",
+        "authors": "Zhang, Q.",
+        "year": "2019",
+        "title": "离线评价指标的合成示例",
+        "source": "示例期刊 D（合成示例）",
+        "doi": "",
+        "locator": "材料/refs.csv#R4；材料/paper-d.pdf §4",
+        "group": "路线B：在线自适应",
+        "status": "verified"
+      }
+    ],
+    "uncertainty": [],
+    "change_records": [
+      {
+        "seq": 1,
+        "action": "render",
+        "target": "manuscript.md",
+        "tool": "render_intro.py",
+        "detail": "四部分；5 论断/2 空白/3 贡献/4 引用"
+      },
+      {
+        "seq": 2,
+        "action": "render",
+        "target": "evidence_map.md",
+        "tool": "render_intro.py",
+        "detail": "claim→citation/source、gap→derivation、contribution→evidence"
+      },
+      {
+        "seq": 3,
+        "action": "status",
+        "target": "result.json",
+        "detail": "status=ok；audit_intro.py 尚需运行；未决项见 uncertainty"
+      },
+      {
+        "seq": 4,
+        "action": "audit",
+        "target": "audit.json",
+        "tool": "audit_intro.py",
+        "detail": "audit=passed；failed=0；result.status=ok"
+      }
+    ]
+  }
+}

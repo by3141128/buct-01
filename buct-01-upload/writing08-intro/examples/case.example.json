@@ -1,0 +1,15 @@
+{
+  "case_id": "EXAMPLE-INTRO-001",
+  "task": "为一篇方法论文撰写引言与相关工作（合成示例，不是正式案例）",
+  "materials": ["材料/refs.csv", "材料/notes.md", "材料/method.md", "材料/exp.md"],
+  "constraints": {"language": "zh", "length": "约 700 字", "citation_style": "unknown"},
+  "output_contract": {
+    "manuscript": "",
+    "evidence_map": "",
+    "status": "",
+    "sources": "",
+    "uncertainty": "",
+    "change_records": ""
+  },
+  "note": "字段名与结构仅用于演示 result.json 的 output_contract 合并；正式案例由平台提供。"
+}

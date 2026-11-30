@@ -1,0 +1,18 @@
+\documentclass{article}
+
+% 本文件仅用于演示 latex_check.py 的最小输入，故意包含若干问题。
+% 注意：这是示例工程，不是任何正式案例或正式案例结果。
+
+\begin{document}
+
+\section{引言}\label{sec:intro}
+见式~\eqref{eq:missing}、图~\ref{fig:missing} 与第~\ref{sec:method} 节。
+
+\section{方法}\label{sec:intro}
+
+正文引用 \cite{goodfellow2016deep}，另有一个未收录的 \cite{not_in_bib}。
+
+\bibliographystyle{plain}
+\bibliography{refs}
+
+\end{document}

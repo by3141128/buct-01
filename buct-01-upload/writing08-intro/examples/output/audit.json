@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "case_id": "EXAMPLE-INTRO-001",
+  "checks": [
+    {"name": "case_id matches", "ok": true, "detail": ""},
+    {"name": "four sections present", "ok": true, "detail": ""},
+    {"name": "reference metadata and claim citations resolve", "ok": true, "detail": ""},
+    {"name": "gaps derive from verified references", "ok": true, "detail": ""},
+    {"name": "contributions have evidence and avoid unsupported superlatives", "ok": true, "detail": ""},
+    {"name": "manuscript and evidence map contain structured items", "ok": true, "detail": ""},
+    {"name": "result.json preserves output_contract and required fields", "ok": true, "detail": ""}
+  ],
+  "note": "合成示例的审计摘要；正式运行由 audit_intro.py 输出逐项 checks。机械审计不证明科学质量。"
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "demo-001",
+  "source": "The yield was 85.2% at 25 °C, and the band gap was 1.12 eV.",
+  "translation": "在 25 °C 下，产率为 85.2%，带隙为 1.12 eV。",
+  "glossary": [
+    {"source": "yield", "target": "产率"},
+    {"source": "band gap", "target": "带隙"}
+  ]
+}

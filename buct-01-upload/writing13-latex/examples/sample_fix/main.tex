@@ -1,0 +1,28 @@
+\documentclass{article}
+\usepackage{amsmath}
+
+% 示例工程（非正式案例结果）：故意植入 4 类可修复问题 + 2 类不可自动修复问题，
+% 用于演示 latex_check.py -> latex_fix.py -> 复核 的闭环。
+
+\begin{document}
+
+\section{Introduction}\label{sec:intro}
+We follow the protocol of Section~\ref{sec:experiment} and report all runs.
+
+\section{Experiments}\label{sec:experiments}
+\begin{align}
+  & \mathcal{L} = \sum_i \ell_i,
+  & \mathcal{R} = \frac{1}{N} \sum_i r_i
+\end{align}
+
+\section{Results}\label{sec:results}
+Results agree with prior work~\cite{goodfellow2016deep}. See
+Figure~\ref{fig:nonexistent} for the ablation and~\cite{missing2024} for details.
+
+\subsection{Discussion}\label{sec:results}
+This subsection revisits Section~\ref{sec:results} in the light of the ablation.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+
+\end{document}

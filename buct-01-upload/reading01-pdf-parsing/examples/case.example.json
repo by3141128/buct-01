@@ -1,0 +1,9 @@
+{
+  "case_id": "EXAMPLE-TWO-COLUMN-001",
+  "questions": [
+    {"id": "q1", "question": "论文的研究目的是什么？"},
+    {"id": "q2", "question": "正文采用了几栏排版？"}
+  ],
+  "output_contract": ["case_id", "status", "answer", "evidence", "uncertainty"],
+  "note": "合成示例，仅演示接口；不是正式测试案例。"
+}

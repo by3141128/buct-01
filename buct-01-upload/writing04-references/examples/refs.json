@@ -1,0 +1,35 @@
+[
+  {
+    "id": "demo-1",
+    "authors": "Zhang, San; Li, Si",
+    "year": "2023",
+    "title": "A Demo Study on Reference Deduplication",
+    "source": "Journal of Demonstration",
+    "volume": "12",
+    "issue": "3",
+    "pages": "100-120",
+    "doi": "10.9999/demo.0001",
+    "type": "journal article"
+  },
+  {
+    "id": "demo-2",
+    "authors": "Zhang S.",
+    "year": "2023",
+    "title": "A Demo Study on Reference Deduplication!",
+    "source": "J. Demonstration",
+    "volume": "12",
+    "issue": "3",
+    "pages": "100-120",
+    "doi": "https://doi.org/10.9999/demo.0001",
+    "type": "J"
+  },
+  {
+    "id": "demo-3",
+    "authors": "Wang, Wu",
+    "year": "2024",
+    "title": "Second Synthetic Paper",
+    "source": "Proc. of Demo Conference",
+    "pages": "1-9",
+    "type": "conference paper"
+  }
+]

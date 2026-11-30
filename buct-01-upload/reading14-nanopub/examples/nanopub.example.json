@@ -1,0 +1,57 @@
+{
+  "case_id": "EXAMPLE-NANOPUB-001",
+  "output_contract": ["case_id", "status", "assertions", "sources", "uncertainty", "change_records"],
+  "note": "合成示例，仅演示接口；不是正式测试案例，也不是任何真实论文结论。",
+  "source": {
+    "paper": "示例论文：X-123 催化剂的合成与活性评估（合成示例，非真实文献）",
+    "authors": ["张三", "李四"],
+    "year": 2024,
+    "version": "v1",
+    "doi": "10.9999/example.nanopub.001"
+  },
+  "assertions": [
+    {
+      "id": "np-X123-001",
+      "text": "X-123 催化剂在 350°C 下将 CO 转化率提高到 92%。",
+      "subject": "X-123 催化剂",
+      "relation": "improves",
+      "object": "CO 转化率至 92%",
+      "condition": "350°C",
+      "confidence": "high",
+      "confidence_basis": "figure_data",
+      "evidence": [
+        {
+          "quote": "At 350°C, the CO conversion over X-123 reached 92%.",
+          "locator": "p4, Fig.2a",
+          "kind": "direct"
+        }
+      ]
+    },
+    {
+      "id": "np-X123-002",
+      "text": "X-123 的活性高于对照催化剂 Y-456。",
+      "subject": "X-123",
+      "relation": "outperforms",
+      "object": "对照催化剂 Y-456",
+      "condition": "相同反应条件下",
+      "confidence": "medium",
+      "confidence_basis": "statistical_result",
+      "evidence": [
+        {
+          "quote": "X-123 showed a turnover frequency 2.1 times higher than Y-456.",
+          "locator": "p5, Table 1",
+          "kind": "direct"
+        }
+      ]
+    }
+  ],
+  "uncertainty": ["Y-456 的比表面积原文未报告。", "该示例为合成数据，不用于任何科学结论。"],
+  "change_records": [
+    {
+      "at": "2026-11-28T00:00:00Z",
+      "by": "example-author",
+      "action": "created",
+      "detail": "生成合成示例，仅演示接口。"
+    }
+  ]
+}
