@@ -1,0 +1,28 @@
+{
+  "title": "示例论文：机器学习势加速固态电解质筛选",
+  "subtitle": "汇报人 / 单位 / 2026-11-28",
+  "constraints": {"max_slides": 12, "audience": "课题组", "minutes": 15},
+  "slides": [
+    {
+      "title": "研究问题",
+      "claim": "固态电解质的高通量筛选受限于 DFT 计算成本",
+      "bullets": ["离子电导率需大量 DFT 采样", "现有经验势精度不足"],
+      "evidence": [{"type": "section", "locator": "§1, p.1", "note": "问题定义"}],
+      "notes": "先用一句话点出瓶颈，再说明为什么现有方法不够。"
+    },
+    {
+      "title": "方法",
+      "claim": "用机器学习势替代 DFT 做大规模分子动力学",
+      "bullets": ["训练集来自 DFT", "Deep Potential 框架"],
+      "evidence": [{"type": "section", "locator": "§2, p.2"}],
+      "notes": "强调训练集与框架，为后续精度讨论铺垫。"
+    },
+    {
+      "title": "结果与局限",
+      "claim": "晶格常数误差 <0.4%，但仅验证单一体系",
+      "bullets": ["晶格常数误差 <0.4%", "未覆盖界面/晶界"],
+      "evidence": [{"type": "table", "locator": "Table 1, p.4"}],
+      "notes": "先给主结果，再主动说明外推局限。"
+    }
+  ]
+}
